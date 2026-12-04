@@ -16,7 +16,8 @@
       "4de50814a1f3cde5217389ead06fa037bb2b9520891e463c185db71efa30710c",
       "4701e2708f36a85774923f65e7e971b4b7c8389fe77c1f6f8f0694e30b8024b1",
       "28286becc307e6e26631fbb26831c6f7bd3a0c1796f397b690e8d70abf63f8d0",
-      "83947173e34edeeaaa49adfdabffaa1c0372eacc571741687856070f268eed3c"
+      "83947173e34edeeaaa49adfdabffaa1c0372eacc571741687856070f268eed3c",
+      "b01944af37fb39e076ff21e11a1a848b0305078e651e6d9670e80b3088124763"
     ],
     "blocked_hwid_hashes": [
       "19311bd9c5d5fbb572b99832c02b925dc3a7ee8e4be1ccbbf9df43b5b1d1c79f",
@@ -79,10 +80,11 @@
       "846da050b50c7c044943b207aa7751b17215f74e2318a6dd5138eb5578db4c7c",
       "6aba1ec71a2202cf22202e7a8227701ec3084d6951c3aaf759f489c96fa3ad80",
       "f4f3d2de2cad3e14a352458a3b4e2a03936fa19e287434b90fd06d45f7b79f1b",
-      "850fbe8a8d7557dd6929505f912048ede4d1de787f1faa74b82784c37512f905"
+      "850fbe8a8d7557dd6929505f912048ede4d1de787f1faa74b82784c37512f905",
+      "9459cebe96c7ce73fd07e911a90416dea155a7b9236ea7192a3b0ec520fefff8"
     ],
-    "issued_ts": 1796408571,
-    "version": "1796408571"
+    "issued_ts": 1796408575,
+    "version": "1796408575"
   },
-  "signature": "F5QcUb0RzngAR9JcbNET4ML2ye2YAgyRo9978LzIjJGqWb6+/G0IUB0+xlGseuGRs7AN0Acx2WRzyfZICnpiQSxvfnAfODvVqtD853/1ZFkd6obRM88BMBOuh3jXSazyLy6co+eDBVDxdusjtczpWY3qRlQ9ILvGEKWFHZYczM4N4iolDGwOxPuPkabSXYuBwNkpxxUEF1ZjwMEOYshqD5VuPVYQ9V0yg3g+KwaImfUmw2dWy1aUssNXprvhzIukpUwGelDp/whvjrXqL7J+aD1DalTdRUU/wyUV+WiziVPEUzT6pMyFIpiQvLNgiOcxK7e/qe2M+cPMj4/RVGb0Cw=="
+  "signature": "KOw3iRhlfsvn7+gS06+HVoSzKcD5Ncx4NhkuDmoaLmoe6KUbqE7HQkbtMOMH6/VzgtlosP/vFcrwarV0R3wjhLqyn+KV7An4M5QUUKWDZoAE9axc1TIoRZjpC7tgTVpnmf/wsRxTkJ+VokRdvBhDYX4yXU1KIgHFpVl8AfOJRs+R/zxvb1AdsiCvKfegzTfHffvxMHjiBJJcdfBsHHjaA9TpHvXJ3g/QKD6J0F64IdnCKaKE3SqCbuGzjqpiNG6PxiefLkL9ia3POs8OGabQa53LwtSlTCZtHrNm4CYK0I5YWeTsHKRdalg0g/uHOPYDcp22HwpGywsLcCk2Yz8Q4Q=="
 }
