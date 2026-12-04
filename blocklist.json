@@ -13,7 +13,8 @@
       "b85f6248003d72d4634c5d65050dc1e35ee79a5ff81f53e3c67cc83afe482e2b",
       "facb5868b6644a4755a1e9a926341ad97ebf5ca177e9d81278494d02a023d827",
       "160e15195bbd9eabd14e74ad717d56e500b8f1aca1786c59d0067402a0db592d",
-      "4de50814a1f3cde5217389ead06fa037bb2b9520891e463c185db71efa30710c"
+      "4de50814a1f3cde5217389ead06fa037bb2b9520891e463c185db71efa30710c",
+      "4701e2708f36a85774923f65e7e971b4b7c8389fe77c1f6f8f0694e30b8024b1"
     ],
     "blocked_hwid_hashes": [
       "19311bd9c5d5fbb572b99832c02b925dc3a7ee8e4be1ccbbf9df43b5b1d1c79f",
@@ -77,8 +78,8 @@
       "6aba1ec71a2202cf22202e7a8227701ec3084d6951c3aaf759f489c96fa3ad80",
       "f4f3d2de2cad3e14a352458a3b4e2a03936fa19e287434b90fd06d45f7b79f1b"
     ],
-    "issued_ts": 1796397068,
-    "version": "1796397068"
+    "issued_ts": 1796397078,
+    "version": "1796397078"
   },
-  "signature": "IqseMEzuP6rpLZHSzpRRORLGQuY78CU5/wCsZdKFaQowyPFaDgcArkogA1hXJKP5i6k1iRzfevg3lvLPmYmEcUSKmjU81FdJtooA/72jNbRdkxu7fh4pwNp+0SpziaZicHcIqT/sbnFTTTRvXdpEel4/5z8Y+Gb4zcwq9SjfC71RqZwVaZwScDu4SMwaD5mYt9kkuyckPFyfbVU/gjAvNo70UVQHZV+zoecqk50aO5x+APlbipBFtn5YH+OE6LyVEG1nOd5onDa8iF11Grk8itDbSY2u2oJnFvsxKQqQ7u4B0fym5rI3KDDburYaob/yJqP5CMSWG70CCLi90OrCdg=="
+  "signature": "RcSsM0IQ0xtLG35e/iWOP3Bo9j88mJg0QuWwG+codjqJG7CBpwJblIddFCV6UwAIjAqme7vaEJ2DTFwolQDOaRRy8YCiDn74MZDdQ3MQibCMkINHQtIuyIVuqZCy9kzDnV7fte738TozKdJ2olGEi4EeaZ4ZXN1Q9wcxI3HSJ4vP1VehGD4vLjyvznu9AnJzRR9DApJjiG6yfdqN3Me53fgfIl0+tp62XmD0RmzRtw7qmeXc51DhsWytortpzDwhdlNGcHVyVH8ucOghEnCn5ZPQJt6fztwoNdLwn5N3lTSvTVldjwMAQlhNuVomHbqfdtJ0T1WzXMo10B+0JLZpUA=="
 }
