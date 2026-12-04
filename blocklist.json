@@ -89,10 +89,11 @@
       "3e6b6cac811b9752b6fcf628433651fa968581e797c08c7de73e52548ad8e02f",
       "d6eee5aeb2ca0389fe4ce778603409ed4ae932c6040d06f8559da076ce863213",
       "af972df87f1ce797634fb77437e671c5a1f5ff41dce467a5a738bac6eb9eab8d",
-      "685a1d96e1d78d1d47c27cee62dfb994544051acdc134effbb9baa76fadb5d8f"
+      "685a1d96e1d78d1d47c27cee62dfb994544051acdc134effbb9baa76fadb5d8f",
+      "423250201b40e3dc2acfe2d568582ae156933203da6dc65936e3b0c097a95960"
     ],
-    "issued_ts": 1796408690,
-    "version": "1796408690"
+    "issued_ts": 1796408695,
+    "version": "1796408695"
   },
-  "signature": "V22T+RGBulp31j4NFISnKBCdP5tW1gJIV+iLcSO5r1ECHVFlroxQdN7FmpBVaQ0vNoHFEnOmMbiKrv0S0xA3AaGbGsr+h4MvLk8lNFDuJun8wNXsPD9V80UomBC4U4JPXfjm9lfUTJL7lntpaAnTd/mUf8ffg5T+DJtDvDyJgQdKQ5NKi8+aCrSAfKxmMM0W9puwC4biFAVrNZk3lBb8wprXSFv8HNFDEqTbwRaygk1Kf7Gb+asxQlUpGOwzwjjkWUa4Mfalh4DtfWLDGI8ZXzOLKO8Qw6ajUrTpAlG4waCWkN17R51qFa9L3d+/as5t8xKMPmQpg2PIflIgihNVbA=="
+  "signature": "G/N3weQTVs3sKqJxYwEihgc+1MRlCIy37gvzx//cJu9JUHQAcaYvuQ8Wlq+cfAHGXrZfhi+McWmQaWiSKT3KTsZuN5b7vHmHWynqmXXLERYc0hYRp9HEqCRbvcsI4c45/JifQj/uy+n9HXyMNqiwpFSwnBwzGFJgTUPEXDg7TsMoMZzH+WlbfoWWtHGQO+dlcKbbq0u9SRWj9nhpXiH/IWlD9NIcnSeDxS5lwxEgP/mIs15jLcHMLbpZgHQuYzgBIC7l9idCWxqEA3IpldMQET9Jp4iug4l9qXEg3zxrLOQ/qtDdl1JWl38F/PuJm4QLA8HbEBbQ3p8/SChGACsdYg=="
 }
